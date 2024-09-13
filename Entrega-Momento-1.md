@@ -1,3 +1,31 @@
+### Requisitos Funcionales
+
+| **ID** | **Categoría**                       | **Requisito**                                                                                                               |
+|--------|-------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| RF1    | Registro y Autenticación de Usuarios | Los usuarios deben poder registrarse utilizando su dirección de correo electrónico.                                         |
+| RF2    | Registro y Autenticación de Usuarios | Implementar autenticación segura.                                                                                            |
+| RF3    | Registro y Autenticación de Usuarios | Implementar funcionalidad de recuperación de contraseñas.                                                                     |
+| RF4    | Perfil de Usuario                   | Los usuarios deben poder crear y editar un perfil profesional con información personal, experiencia laboral, educación, habilidades y certificaciones. |
+| RF5    | Perfil de Usuario                   | Permitir la carga de una foto de perfil y un banner personalizado.                                                            |
+| RF6    | Conexiones y Red de Contactos        | Implementar un sistema que permita enviar y recibir solicitudes de conexión.                                                 |
+| RF7    | Conexiones y Red de Contactos        | Los usuarios deben poder gestionar sus conexiones.                                                                           |
+| RF8    | Conexiones y Red de Contactos        | Visualización de actualizaciones de contactos en un feed de noticias.                                                         |
+| RF9    | Publicaciones y Contenido            | Permitir a los usuarios crear y publicar actualizaciones de estado, artículos y compartir contenido multimedia.                |
+| RF10   | Publicaciones y Contenido            | Implementar funcionalidades de “me gusta” y comentarios en publicaciones.                                                     |
+| RF11   | Búsqueda y Exploración de Perfiles   | Implementar un motor de búsqueda para perfiles, empresas y ofertas de empleo.                                                 |
+| RF12   | Búsqueda y Exploración de Perfiles   | Los resultados deben ser filtrables por ubicación, industria y nivel de experiencia.                                           |
+| RF13   | Ofertas de Empleo                    | Las empresas deben poder publicar ofertas de empleo.                                                                          |
+| RF14   | Ofertas de Empleo                    | Los usuarios deben poder postularse a ofertas de empleo y gestionar sus postulaciones.                                       |
+| RF15   | Mensajería y Notificaciones          | Implementar un sistema de mensajería interna.                                                                                 |
+| RF16   | Mensajería y Notificaciones          | Notificaciones en tiempo real para nuevas solicitudes de conexión, mensajes, y actualizaciones.                              |
+| RF17   | Privacidad y Configuración de la Cuenta | Permitir a los usuarios ajustar la privacidad de su perfil.                                                                  |
+| RF18   | Privacidad y Configuración de la Cuenta | Gestión de configuraciones de cuenta y notificaciones.                                                                        |
+| RF19   | Integración con Otras Plataformas    | Integrar servicios de terceros para importación de datos, como portafolios y certificaciones.                                |
+| RF20   | Integración con Otras Plataformas    | Opciones para compartir perfiles y contenido en otras redes sociales.                                                          |
+| RF21   | Interfaz y Experiencia de Usuario    | Diseñar una interfaz adaptable a dispositivos móviles y de escritorio.                                                         |
+| RF22   | Interfaz y Experiencia de Usuario    | Cumplir con estándares de usabilidad y accesibilidad.                                                                         |
+
+
 ## Historias de Usuario
 
 ### Registro de Usuarios
