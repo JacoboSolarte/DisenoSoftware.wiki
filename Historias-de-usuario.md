@@ -7,10 +7,9 @@
 | **1: Registro con Correo Electrónico** | Como usuario nuevo quiero registrarme utilizando mi dirección de correo electrónico y una contraseña. Para que pueda crear una cuenta en la plataforma sin complicaciones. |
 | **2: Inicio de Sesión Seguro** | Como usuario registrado quiero iniciar sesión de manera segura con mi correo electrónico y contraseña para que mis datos y mi cuenta estén protegidos. |
 | **3: Recuperación de Contraseña** | Como usuario que ha olvidado mi contraseña quiero tener la opción de recuperar mi contraseña a través de un enlace enviado a mi correo electrónico para que pueda acceder nuevamente a mi cuenta sin problemas. |
-| **4: Cumplimiento de Estándares de Seguridad** | Como administrador de la plataforma quiero que la autenticación sea segura y cumpla con los estándares de seguridad para proteger la información de los usuarios y prevenir accesos no autorizados. |
-| **5: Confirmación de Correo Electrónico** | Como usuario que se acaba de registrar quiero recibir un correo de confirmación con un enlace para verificar mi cuenta para que pueda asegurar que mi dirección de correo electrónico es válida y mi cuenta está activa. |
-| **6: Bloqueo Temporal de Cuenta** | Como administrador de la plataforma quiero que las cuentas se bloqueen temporalmente después de varios intentos fallidos de inicio de sesión para que se evite el acceso no autorizado mediante ataques de fuerza bruta. |
-| **7: Registro de Actividades de Inicio de Sesión** | Como administrador de la plataforma quiero tener acceso a un registro de las actividades de inicio de sesión para que pueda monitorear el acceso y detectar posibles intentos de acceso no autorizado. |
+| **4: Confirmación de Correo Electrónico** | Como usuario que se acaba de registrar quiero recibir un correo de confirmación con un enlace para verificar mi cuenta para que pueda asegurar que mi dirección de correo electrónico es válida y mi cuenta está activa. |
+| **5: Bloqueo Temporal de Cuenta** | Como administrador de la plataforma quiero que las cuentas se bloqueen temporalmente después de varios intentos fallidos de inicio de sesión para que se evite el acceso no autorizado mediante ataques de fuerza bruta. |
+| **6: Registro de Actividades de Inicio de Sesión** | Como administrador de la plataforma quiero tener acceso a un registro de las actividades de inicio de sesión para que pueda monitorear el acceso y detectar posibles intentos de acceso no autorizado. |
 
 ### Perfil de Usuario
 
