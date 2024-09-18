@@ -60,7 +60,6 @@
 | RF19.1 | Permitir a los usuarios eliminar sus publicaciones en cualquier momento mediante una opción de eliminación. |
 | RF19.2 | Retirar el contenido no deseado de la vista en el perfil del usuario y en el feed de sus contactos. |
 
-### Historias de usuarios
 ### Búsqueda y Exploración de Perfiles
 
 | **Requisito** | **Descripción** |
@@ -71,6 +70,7 @@
 | RF21.2 | Mostrar resultados de búsqueda con información relevante como nombre de la empresa y ubicación. |
 | RF22.1 | Permitir a los usuarios buscar ofertas de empleo utilizando palabras clave o filtros de búsqueda.
 
+### Historias de usuarios
 ### Autenticación y Registro de Usuarios
 
 | **ID** | **Historia de Usuario** | **Descripción** |
@@ -239,4 +239,14 @@
 |--------|-----------------|------------------------------------------|---------------|----------------------|------------------------------------------------------------------|--------------------------------------|
 | U1     | Usuario         | Interacción del usuario con la interfaz   | Sistema       | Operación normal     | La interfaz es intuitiva y permite realizar tareas fácilmente.   | Tasa de satisfacción de usuarios ≥ 85% |
 | U2     | Usuario         | Uso de tutoriales o guías de uso          | Sistema       | Operación normal     | Los usuarios comprenden y utilizan las nuevas funcionalidades efectivamente. | Porcentaje de usuarios que completan los tutoriales ≥ 90% |
+
+### Link Miro
+https://miro.com/welcomeonboard/OUthS3pHNVl4M1hnUEsyallWbzRzZVJjc3JFc1BSTXEyckFkTGo1TkEzZ0FsWXNEbEFmaDVtcWM0UE9Zckt4WXwzNDU4NzY0NTk5OTQzOTkxNjk0fDI=?share_link_id=217920553360 
+
+### Diagrama de clases
+![DiagramClassProject](https://github.com/user-attachments/assets/0d1e7fe0-6cd4-47b4-9b21-e3fa98205a64)
+
+### Diagrama de contexto
+
+
 
