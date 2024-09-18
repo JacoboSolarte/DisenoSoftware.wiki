@@ -3,11 +3,11 @@
 
 | **Requisito** | **Descripción** |
 |---------------|-----------------|
-| RF1.1 | Permitir registro con correo electrónico y contraseña, validando formato y seguridad. |
-| RF1.2 | Permitir registro con redes sociales y sincronizar datos automáticamente. |
+| RF1.1 | Permitir registro con correo electrónico y contraseña. |
+| RF1.2 | Permitir registro con redes sociales. |
 | RF2.1 | Enviar y requerir verificación de correo electrónico para activar la cuenta. |
 | RF2.2 | Proveer opción para recuperar y restablecer contraseñas olvidadas mediante un enlace. |
-| RF3.1 | Permitir inicio de sesión con correo electrónico y contraseña, y aplicar medidas estándar de autenticación. |
+| RF3.1 | Permitir inicio de sesión con correo electrónico y contraseña. |
 | RF3.2 | Habilitar autenticación de dos factores para añadir seguridad. |
 | RF3.3 | Bloquear cuentas tras intentos fallidos y desbloquear automáticamente después de un período específico. |
 
@@ -196,7 +196,7 @@
 | 11 | Configurar Autenticación de Dos Factores | Como usuario, quiero activar la autenticación de dos factores para añadir una capa adicional de seguridad a mi cuenta, de modo que el sistema requiera un segundo factor de autenticación además de la contraseña. |
 
 
-
+### Esenarios de calidad
 
 ### Tabla 1: Seguridad
 
@@ -249,7 +249,6 @@ https://miro.com/welcomeonboard/OUthS3pHNVl4M1hnUEsyallWbzRzZVJjc3JFc1BSTXEyckFk
 ### Diagrama de contexto
 https://miro.com/welcomeonboard/U1dhQ3NFTzIwVGxSWjd3cFpzVzllUkt5aXE0aFRvcXowNVUxTW90WnNnbDNjeW80NWV1RFY0V3pBS3VLcW9RbnwzNDU4NzY0NTc5Njg2ODU2Njk4fDI=?share_link_id=523031445910
 
-![DIAGRAMA CONTEXTO](https://github.com/user-attachments/assets/ddb5ab3f-0826-4157-9c53-77480af51e49)
 
 
 
