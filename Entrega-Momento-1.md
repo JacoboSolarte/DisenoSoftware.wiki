@@ -247,6 +247,7 @@ https://miro.com/welcomeonboard/OUthS3pHNVl4M1hnUEsyallWbzRzZVJjc3JFc1BSTXEyckFk
 ![DiagramClassProject](https://github.com/user-attachments/assets/0d1e7fe0-6cd4-47b4-9b21-e3fa98205a64)
 
 ### Diagrama de contexto
+![DIAGRAMA CONTEXTO](https://github.com/user-attachments/assets/ddb5ab3f-0826-4157-9c53-77480af51e49)
 
 
 
