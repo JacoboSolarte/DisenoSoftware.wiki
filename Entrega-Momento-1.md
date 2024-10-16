@@ -278,7 +278,7 @@
 https://miro.com/welcomeonboard/OUthS3pHNVl4M1hnUEsyallWbzRzZVJjc3JFc1BSTXEyckFkTGo1TkEzZ0FsWXNEbEFmaDVtcWM0UE9Zckt4WXwzNDU4NzY0NTk5OTQzOTkxNjk0fDI=?share_link_id=217920553360 
 
 ### Diagrama de clases
-![Imagen de WhatsApp 2024-10-16 a las 11 57 13_603c7d32](https://github.com/user-attachments/assets/b49c5327-8c58-4f95-9dbb-78a0e412a9b9)
+![DiagramClassProject](https://github.com/user-attachments/assets/16f59756-461e-4514-95e3-1e6de3df8030)
 
 ### Diagrama de contexto
 https://miro.com/app/board/uXjVLdtfMSg=/?share_link_id=702861784863
